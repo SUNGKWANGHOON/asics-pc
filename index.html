@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>ASICS</title>
+	<script src="js/jquery-3.7.1.js"></script> 
+	<script src="js/script.js"></script>
+	<link rel="stylesheet" href="css/style.css">
+	<!-- 폰트 -->
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&display=swap" rel="stylesheet">
+</head>
+<body>
+	<!-- 모달 채팅 위젯 -->
+	<div class="chat-widget" aria-live="polite">
+		<button class="chat-toggle"
+			aria-controls="chatPanel"
+			aria-expanded="false"
+			aria-haspopup="dialog">💬
+		</button>
+
+		<!-- 모달 대화상자 -->
+		<div id="chatPanel"
+			class="chat-panel"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="chatTitle"
+			hidden>
+			<header class="chat-header">
+				<strong id="chatTitle">헬프 채팅</strong>
+				<button class="chat-close" aria-label="닫기">✕</button>
+			</header>
+
+			<div class="chat-body">
+				<div class="msg bot">무엇을 도와드릴까요?</div>
+			</div>
+
+			<form class="chat-input" autocomplete="off">
+				<label class="visually-hidden" for="chatMsg2">메시지 입력</label>
+				<input id="chatMsg2" type="text" placeholder="메시지를 입력하세요…">
+				<button type="submit">전송</button>
+			</form>
+		</div>
+	</div>
+	<!-- 랩 -->
+	<div class="wrap">
+		<div class="inner">
+			<header>
+				<div class="headerTop">
+					<a href="#">
+						<h2>
+							아식스코리아를 사칭한 온라인 판매 사이트 주의 안내
+						</h2>
+					</a>
+				</div>
+				<div class="headernav">
+					<ul class="navbar">
+						<li>
+							<a href="#">회원가입</a>
+						</li>
+						<li>
+							<a href="#">로그인</a>
+						</li>
+						<li>
+							<a href="#">주문조회</a>
+						</li>
+						<li>
+							<a href="#">최근본상품</a>
+						</li>
+						<li>
+							<a href="#">관심상품</a>
+						</li>
+						<li>
+							<a href="#">커뮤니티</a>
+						</li>
+					</ul>
+				</div>
+				<div class="headergnb">
+					<h1>
+						<a href="#">
+							<img src="images/logo.png" alt="로고">
+						</a>
+					</h1>
+					<nav class="gnb">
+						<ul class="main-menu">
+							<li class="has-mega">
+								<a href="#">New Arrivals</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<h4>Mens</h4>
+									</div>
+									<div class="mega-column">
+										<h4>Womens</h4>
+									</div>
+									<div class="mega-column">
+										<h4>Compression</h4>
+									</div>
+									<div class="mega-column">
+										<h4>Acc</h4>
+									</div>
+								</div>
+							</li>
+							<li class="has-mega">
+								<a href="#">Men</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<h4>신발</h4>
+										<ul>
+											<li><a href="#">러닝화</a></li>
+											<li><a href="#">테니스화</a></li>
+											<li><a href="#">트레이닝화</a></li>
+											<li><a href="#">농구화</a></li>
+											<li><a href="#">축구화</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>의류</h4>
+										<ul>
+											<li><a href="#">자켓</a></li>
+											<li><a href="#">스웨터</a></li>
+											<li><a href="#">롱 슬리브</a></li>
+											<li><a href="#">숏 슬리브</a></li>
+											<li><a href="#">팬츠</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>용품</h4>
+										<ul>
+											<li><a href="#">가방</a></li>
+											<li><a href="#">모자</a></li>
+											<li><a href="#">양말</a></li>
+											<li><a href="#">기타 악세서리</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>스포츠</h4>
+										<ul>
+											<li><a href="#">러닝</a></li>
+											<li><a href="#">테니스</a></li>
+											<li><a href="#">트레일러닝</a></li>
+											<li><a href="#">트랙</a></li>
+											<li><a href="#">필드</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li class="has-mega">
+								<a href="#">Women</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<h4>신발</h4>
+										<ul>
+											<li><a href="#">러닝화</a></li>
+											<li><a href="#">테니스화</a></li>
+											<li><a href="#">트레이닝화</a></li>
+											<li><a href="#">농구화</a></li>
+											<li><a href="#">축구화</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>의류</h4>
+										<ul>
+											<li><a href="#">자켓</a></li>
+											<li><a href="#">스웨터</a></li>
+											<li><a href="#">롱 슬리브</a></li>
+											<li><a href="#">숏 슬리브</a></li>
+											<li><a href="#">팬츠</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>용품</h4>
+										<ul>
+											<li><a href="#">가방</a></li>
+											<li><a href="#">모자</a></li>
+											<li><a href="#">양말</a></li>
+											<li><a href="#">기타 악세서리</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>스포츠</h4>
+										<ul>
+											<li><a href="#">러닝</a></li>
+											<li><a href="#">테니스</a></li>
+											<li><a href="#">트레일러닝</a></li>
+											<li><a href="#">트랙</a></li>
+											<li><a href="#">필드</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li class="has-mega">
+								<a href="#">Sports</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<ul>
+											<li><a href="#">러닝</a></li>
+											<li><a href="#">마라톤</a></li>
+											<li><a href="#">트레일 러닝</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<ul>
+											<li><a href="#">테니스</a></li>
+											<li><a href="#">배구 & 인도어</a></li>
+											<li><a href="#">트랙 & 필드</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<ul>
+											<li><a href="#">농구</a></li>
+											<li><a href="#">레슬링</a></li>
+											<li><a href="#">축구</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li class="has-mega">
+								<a href="#">Sportstyle</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<h4>신발</h4>
+										<ul>
+											<li><a href="#">VINTAGE TECH</a></li>
+											<li><a href="#">MODERN</a></li>
+											<li><a href="#">CLASSIC</a></li>
+											<li><a href="#">VISIBLE TECH</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>의류</h4>
+										<ul>
+											<li><a href="#">자켓</a></li>
+											<li><a href="#">점퍼</a></li>
+											<li><a href="#">팬츠</a></li>
+											<li><a href="#">용품</a></li>
+										</ul>
+									</div>
+									<div class="mega-column">
+										<h4>컬렉션</h4>
+										<ul>
+											<li><a href="#">젤 카야노</a></li>
+											<li><a href="#">젤 님버스</a></li>
+											<li><a href="#">젤 DS 트레이너</a></li>
+											<li><a href="#">젤 누노비키</a></li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li class="has-mega">
+								<a href="#">#RUN</a>
+								<div class="mega-menu">
+									<div class="mega-column">
+										<h4>SHOE FINDER</h4>
+									</div>
+									<div class="mega-column">
+										<h4>ASICS MAGAZINE</h4>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</nav>
+					<div class="headericon">
+						<ul class="hicons">
+							<li>
+								<a href="#">
+									<img src="images/icon_search.png" alt="icon">
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="images/icon_love.png" alt="icon">
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="images/icon_basket.png" alt="icon">
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="images/icon_login.png" alt="icon">
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<img src="images/icon_note.png" alt="icon">
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</header>
+			<main>
+				<div class="slide">
+					<ul class="frame">
+						<li>
+							<a href="#">
+								<img src="images/slide1.jpg" alt="slide">
+							</a>
+						</li>
+						<li>
+							<a href="#">
+								<img src="images/slide2.jpg" alt="slide">
+							</a>
+						</li>
+						<li>
+							<a href="#">
+									<img src="images/slide3.jpg" alt="slide">
+								</a>
+							</li>
+						<li>
+							<a href="#">
+								<img src="images/slide4.jpg" alt="slide">
+							</a>
+						</li>
+					</ul>
+					<div class="indicator">
+						<span class="dot active"></span>
+						<span class="dot"></span>
+						<span class="dot"></span>
+						<span class="dot"></span>
+					</div>
+				</div>
+				<div class="shop">
+					<div class="shopT">
+						<h2>SHOP BY SPORTS</h2>
+					</div>
+					<div class="shopM">
+						<article class="shopBox" style="background-image: url('images/shop1.jpg');">
+							<div class="overlay">
+								<h2 class="shopText">Running</h2>
+								<div class="shopbutton">VIEW ALL</div>
+							</div>
+						</article>
+						<article class="shopBox" style="background-image: url('images/shop2.jpg');">
+							<div class="overlay">
+								<h2 class="shopText">Training</h2>
+								<div class="shopbutton">VIEW ALL</div>
+							</div>
+						</article>
+						<article class="shopBox" style="background-image: url('images/shop3.jpg');">
+							<div class="overlay">
+								<h2 class="shopText">Compression</h2>
+								<div class="shopbutton">VIEW ALL</div>
+							</div>
+						</article>
+					</div>
+				</div>
+				<div class="product-section">
+					<h2>ASICS의 초경량 러닝 싱글렛 시리즈, 스피드를 입다</h2>
+					<p class="fade-in">이 제품은 최신 기술로 제작되어 뛰어난 내구성을 제공합니다.</p>
+					<p class="fade-in delay1">가벼운 무게와 편안한 착용감으로 일상과 운동에 모두 적합합니다.</p>
+					<p class="fade-in delay2">스타일리시한 디자인으로 패션과 기능성을 동시에 만족시킵니다.</p>
+				</div>
+				<section class="best-items">
+					<h2>BEST ITEMS</h2>
+					<div class="submenu">
+						<ul>
+							<li>Mens</li>
+							<li class="active">Womens</li>
+							<li>Compression</li>
+							<li>Acc</li>
+						</ul>
+					</div>
+					<div class="item-grid">
+						<article class="item">
+						<img src="images/item1.png" alt="우먼 라이트 니트 싱글렛">
+						<h3>우먼 라이트 니트 싱글렛</h3>
+						<p>89,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item2.png" alt="우먼 텍티브리츠 라이크 쇼츠">
+						<h3>우먼 텍티브리츠 라이크 쇼츠</h3>
+						<p>95,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item3.png" alt="우먼 바기노 텍플스 실더스 브라탑">
+						<h3>우먼 바기노 텍플스 실더스 브라탑</h3>
+						<p>89,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item4.png" alt="우먼 바기노 텍플스 실더스 타이츠">
+						<h3>우먼 바기노 텍플스 실더스 타이츠</h3>
+						<p>79,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item5.png" alt="우먼 트레이닝 테일 브라탑">
+						<h3>우먼 트레이닝 테일 브라탑</h3>
+						<p>79,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item6.png" alt="우먼 트레이닝 코어 액스 로고 타이츠">
+						<h3>우먼 트레이닝 코어 액스 로고 타이츠</h3>
+						<p>69,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item7.png" alt="우먼 매쉬쇼더 싱글렛">
+						<h3>우먼 매쉬쇼더 싱글렛</h3>
+						<p>123,000원</p>
+						</article>
+						<article class="item">
+						<img src="images/item8.png" alt="우먼 핏 박스">
+						<h3>우먼 핏 박스</h3>
+						<p>49,000원</p>
+						</article>
+					</div>
+
+					<div class="buy-button">
+						<a href="#">구매하러 가기</a>
+					</div>
+				</section>
+				<section class="main-banner">
+					<div class="banner-inner">
+						<img src="images/banner-shoes.png.png" alt="MAGIC SPEED 4" class="banner-shoes">
+						<h2 class="banner-title">MAGIC SPEED™ 4</h2>
+						<p class="banner-sub">NEW ARRIVALS</p>
+						<div class="buy-button">
+						<a href="#">구매하러 가기</a>
+						</div>
+					</div>
+				</section>
+				<div class="product-section">
+					<h2>한계를 넘는 속도, ASICS MAGIC SPEED™ 4</h2>
+					<p class="fade-in">ASICS MAGIC SPEED™ 4는 스피드를 갈망하는 러너들을 위한 궁극의 러닝화입니다.</p>
+					<p class="fade-in delay1">엘리트 레이스와 고강도 트레이닝을 위해 설계된 이 제품은, 가볍고 반응성이 뛰어난 구조를 바탕으로 착지에서 추진까지 매 순간 놀라운 에너지 리턴을 제공합니다. </p>
+					<p class="fade-in delay2">초경량 FF BLAST™ PLUS 미드솔과 전장 카본 플레이트의 조화는 매 걸음마다 강력한 추진력을 전달하며, 최상의 퍼포먼스를 위한 이상적인 조건을 만들어줍니다.</p>
+				</div>
+				<section class="runner-banner">
+					<div class="runner-image">
+						<img src="images/runner-banner.png" alt="MAGIC SPEED Running">
+					</div>
+					<div class="runner-text">
+						<p class="sub">기록을 위한 질주</p>
+						<h2>MAGIC SPEED</h2>
+						<p class="quote">"속도의 한계를 넘어, MAGIC처럼 달린다"</p>
+						<a href="#" class="runner-btn">SEE MORE</a>
+					</div>
+				</section>
+				<section class="our-brand">
+					<h2>OUR BRAND</h2>
+					<ul class="brand-category">
+						<li>Magic Speed</li>
+						<li><strong>GEL-Kayano</strong></li>
+						<li>Novablast</li>
+						<li>GT-2000</li>
+					</ul>
+					<div class="brand-slider" id="brandSlider">
+						<div class="brand-track">
+						<article class="shoe">
+							<svg class="brand-icon" width="80" height="80" viewBox="0 0 100 100">
+							<circle cx="50" cy="50" r="45" stroke="#011E62" stroke-width="4" fill="none" />
+							<text
+							x="50%"
+							y="55%"
+							text-anchor="middle"
+							fill="#011E62"
+							font-size="14"
+							font-family="Arial, sans-serif"
+							>NEW</text> 
+							</svg>
+							<img src="images/shoe1.png" alt="젤 카야노 32">
+							<h3>젤 카야노 32</h3>
+							<p>199,000원</p>
+						</article>
+						<article class="shoe">
+							<svg class="brand-icon" width="80" height="80" viewBox="0 0 100 100">
+							<circle cx="50" cy="50" r="45" stroke="#011E62" stroke-width="4" fill="none" />
+							<text
+							x="50%"
+							y="55%"
+							text-anchor="middle"
+							fill="#011E62"
+							font-size="14"
+							font-family="Arial, sans-serif"
+							>NEW</text>
+							</svg>
+							<img src="images/shoe2.png" alt="젤 카야노 32">
+							<h3>젤 카야노 32</h3>
+							<p>199,000원</p>
+						</article>
+						<article class="shoe">
+							<svg class="brand-icon" width="80" height="80" viewBox="0 0 100 100">
+							<circle cx="50" cy="50" r="45" stroke="#011E62" stroke-width="4" fill="none" />
+							<text
+							x="50%"
+							y="55%"
+							text-anchor="middle"
+							fill="#011E62"
+							font-size="14"
+							font-family="Arial, sans-serif"
+							>NEW</text>
+							</svg>
+							<img src="images/shoe3.png" alt="젤 카야노 32(2E)">
+							<h3>젤 카야노 32(2E)</h3>
+							<p>199,000원</p>
+						</article>
+						<article class="shoe">
+							<svg class="brand-icon" width="80" height="80" viewBox="0 0 100 100">
+							<circle cx="50" cy="50" r="45" stroke="#ff2200" stroke-width="4" fill="none" />
+							<text
+							x="50%"
+							y="55%"
+							text-anchor="middle"
+							fill="#FF6600"
+							font-size="14"
+							font-family="Arial, sans-serif"
+							>HOT</text>
+							</svg>
+							<img src="images/shoe4.png" alt="젤 카야노 32">
+							<h3>젤 카야노 32</h3>
+							<p>199,000원</p>
+						</article>
+						<article class="shoe">
+							<svg class="brand-icon" width="80" height="80" viewBox="0 0 100 100">
+							<circle cx="50" cy="50" r="45" stroke="#FF2200" stroke-width="4" fill="none" />
+							<text
+							x="50%"
+							y="55%"
+							text-anchor="middle"
+							fill="#FF6600"
+							font-size="14"
+							font-family="Arial, sans-serif"
+							>HOT</text>
+							</svg>
+							<img src="images/shoe5.png" alt="젤 카야노 32">
+							<h3>젤 카야노 32</h3>
+							<p>199,000원</p>
+						</article>
+						</div>
+					</div>
+				</section>
+				<section class="instagram">
+					<h2>INSTAGRAM</h2>
+					<div class="insta-slider" id="instaSlider">
+						<div class="insta-track">
+							<div class="insta-post">
+								<img src="images/insta1.png" alt="@user1">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta2.png" alt="@user2">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta3.png" alt="@user3">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta4.png" alt="@user4">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta5.png" alt="@user4">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta6.png" alt="@user4">
+								<p>GT-2160™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta7.png" alt="@user4">
+								<p>GEL-NUNOBIKI™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta8.png" alt="@user4">
+								<p>GEL-NUNOBIKI™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta9.png" alt="@user4">
+								<p>GEL-NUNOBIKI™</p>
+							</div>
+							<div class="insta-post">
+								<img src="images/insta10.png" alt="@user4">
+								<p>GEL-NUNOBIKI™</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="community">
+					<h2>COMMUNITY</h2>
+					<div class="community-grid">
+						<div class="comm-box">
+							<img src="images/community1.png" alt="알림 수신 동의">
+							<div class="comm-text">
+								<p>수신 동의 시<br><strong>포인트 지급!</strong></p>
+								<span>알림 수신 동의 시 추가 포인트 지급</span>
+								<a href="#">자세히 보기</a>
+							</div>
+						</div>
+						<div class="comm-box">
+							<img src="images/community2.png" alt="런 앰배서더">
+							<div class="comm-text">
+								<p><strong>RUN AMBASSADOR</strong></p>
+								<span>ASICS 러닝 앰배서더에 도전하세요!</span>
+								<a href="#">자세히 보기</a>
+							</div>
+						</div>
+						<div class="comm-box">
+							<img src="images/community3.png" alt="첫 구매 혜택">
+							<div class="comm-text">
+								<p>이 달의<br><strong>첫 구매 할인 혜택</strong></p>
+								<span>첫 구매 시 쿠폰 & 포인트 혜택</span>
+								<a href="#">자세히 보기</a>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer">
+				<div class="footer-inner">
+					<!-- 왼쪽 로고 & 고객센터 -->
+					<div class="footer-left">
+					<img src="images/logo-footer.png" alt="ASICS 로고" class="footer-logo">
+					<div class="footer-contact">
+						<p class="contact-title">고객상담실</p>
+						<p class="contact-number">080-929-3535 | 080-930-3535</p>
+						<p class="contact-time">운영시간 : 월~금 AM 10:00~PM 17:00<br>점심시간 : PM 12:00~PM 13:00<br>*공휴일은 고객상담실 휴무입니다.</p>
+					</div>
+					<div class="footer-social">
+						<a href="#"><img src="images/sns1.png" alt="sns"></a>
+						<a href="#"><img src="images/sns2.png" alt="sns"></a>
+						<a href="#"><img src="images/sns3.png" alt="sns"></a>
+						<a href="#"><img src="images/sns4.png" alt="sns"></a>
+						<a href="#"><img src="images/sns5.png" alt="sns"></a>
+					</div>
+					</div>
+
+					<!-- 오른쪽 링크 -->
+					<div class="footer-links">
+					<div>
+						<h4>고객센터</h4>
+						<ul>
+						<li><a href="#">공지사항</a></li>
+						<li><a href="#">1:1문의</a></li>
+						<li><a href="#">주문조회</a></li>
+						<li><a href="#">FAQ</a></li>
+						<li><a href="#">사이즈 가이드</a></li>
+						</ul>
+					</div>
+					<div>
+						<h4>회사소개</h4>
+						<ul>
+						<li><a href="#">About ASICS</a></li>
+						<li><a href="#">Sustainability</a></li>
+						<li><a href="#">Carbon Footprint</a></li>
+						<li><a href="#">Move Her Mind</a></li>
+						</ul>
+					</div>
+					<div>
+						<h4>매장찾기</h4>
+					</div>
+					<div>
+						<h4>이용약관</h4>
+						<ul>
+						<li><a href="#">쿠키규정</a></li>
+						<li><a href="#"><strong>개인정보처리방침</strong></a></li>
+						</ul>
+					</div>
+					</div>
+
+					<!-- 하단 회사정보 -->
+					<div class="footer-bottom">
+					<p>
+						(주)아식스코리아 / 대표 : 김원무<br>
+						주소 : 서울특별시 중구 을지로5길 16 (삼화타워) 14F<br>
+						대표 전화 : 02-3663-8335 / 고객 상담실 : 080-930-3535<br>
+						사업자등록번호 : 109-86-10809<br>
+						통신판매신고번호 : 2018-서울중구-0740<br>
+						E-mail : customercare-kr@asic.com<br>
+						사업자정보확인<br>
+						© 2024 ASICS Korea
+					</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+	<!-- 탑버튼	 -->
+	<button id="topBtn" title="Go to top">
+		Top
+	</button>
+</body>
+</html>
